@@ -1,0 +1,10 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+
+scrape_configs:
+  - job_name: "transaction-risk-service"
+    static_configs:
+      - targets: ["app:8000"]
+        labels:
+          service: "transaction-risk-service"
